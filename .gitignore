@@ -1,0 +1,31 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# environments
+.venv/
+env/
+*.conda
+*.lock
+
+# data & results (do NOT upload large files)
+*.h5ad
+*.h5
+*.loom
+*.rds
+*.csv
+*.tsv
+*.png
+*.pdf
+*.tif
+*.tiff
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PyCharm
+.idea/
